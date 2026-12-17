@@ -1,0 +1,32 @@
+{
+  "id": "row-house",
+  "name": "Row house with sloped attic",
+  "synthetic": true,
+  "units": "meters",
+  "outerWallThicknessM": 0.3,
+  "floors": [
+    { "id": "ground", "interiorWidthM": 5.4, "interiorDepthM": 9.6, "exteriorWidthM": 6.0, "exteriorDepthM": 10.2, "clearHeightM": 2.6, "aboveGrade": true },
+    { "id": "first", "interiorWidthM": 5.4, "interiorDepthM": 9.6, "exteriorWidthM": 6.0, "exteriorDepthM": 10.2, "clearHeightM": 2.6, "aboveGrade": true },
+    {
+      "id": "attic",
+      "interiorWidthM": 5.4,
+      "interiorDepthM": 9.6,
+      "exteriorWidthM": 6.0,
+      "exteriorDepthM": 10.2,
+      "ridgeHeightM": 3.2,
+      "aboveGrade": true,
+      "finished": true,
+      "fixedStair": true,
+      "daylightGlassM2": 1.0,
+      "slopedStripsEachEaveM": {
+        "below1_00m": 0.7,
+        "below1_50m": 1.2,
+        "below1_80m": 1.5,
+        "between1_00mAnd2_00m": 1.1,
+        "atLeast2_13mCenterDepthM": 5.6
+      }
+    }
+  ],
+  "outdoor": [],
+  "outbuildings": []
+}

@@ -1,0 +1,16 @@
+{
+  "id": "city-apartment",
+  "name": "City apartment with 10 m² balcony",
+  "synthetic": true,
+  "units": "meters",
+  "outerWallThicknessM": 0.25,
+  "floors": [
+    { "id": "flat", "interiorWidthM": 8.0, "interiorDepthM": 9.0, "exteriorWidthM": 8.5, "exteriorDepthM": 9.5, "clearHeightM": 2.65, "aboveGrade": true }
+  ],
+  "outdoor": [
+    { "id": "balcony", "kind": "balcony", "widthM": 5.0, "depthM": 2.0, "exclusive": true, "woflvWeight": 0.25 }
+  ],
+  "outbuildings": [
+    { "id": "storage", "kind": "external-storage", "widthM": 2.5, "depthM": 2.0, "reachableFromInside": false }
+  ]
+}

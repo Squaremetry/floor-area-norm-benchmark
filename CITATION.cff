@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "Squaremetry Open Floor Area Norm Benchmark"
+message: "If you use this benchmark dataset, please cite it as below."
+type: dataset
+authors:
+  - name: "Squaremetry"
+    website: "https://squaremetry.com"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: CC-BY-4.0
+url: "https://squaremetry.com/research/norm-benchmark/"
+keywords:
+  - floor-area
+  - NEN-2580
+  - ANSI-Z765
+  - RICS-GIA
+  - WoFlV
+  - Loi-Carrez
+  - Loi-Boutin
+  - real-estate-measurement

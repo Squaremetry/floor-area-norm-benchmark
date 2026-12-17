@@ -1,0 +1,19 @@
+home_id,home_name,standard,country,rule_set_id,rule_set_version,rule_status,area_m2,area_sqft,diff_vs_nl_pct
+row-house,"Row house with sloped attic","ANSI Z765 (GLA)",US,us-ansi-z765-2021,0.3.0,Under review,170.6,1837,19.6
+row-house,"Row house with sloped attic","RICS GIA (full internal)",UK,uk-gia,0.1.0,Proposal,155.5,1674,9
+row-house,"Row house with sloped attic","NEN 2580 / Meetinstructie (GOW)",NL,nl-meetinstructie-2019-07,0.1.5,Reviewed,142.6,1535,0
+row-house,"Row house with sloped attic","WoFlV (Wohnfläche)",DE,de-woflv-2004,0.3.0,Proposal,142,1529,-0.4
+row-house,"Row house with sloped attic","Loi Carrez (Privative)",FR,fr-carrez-1996,0.2.0,Proposal,139.3,1500,-2.3
+row-house,"Row house with sloped attic","Loi Boutin (Habitable)",FR,fr-boutin-2009,0.2.0,Proposal,139.3,1500,-2.3
+city-apartment,"City apartment with 10 m² balcony","ANSI Z765 (GLA)",US,us-ansi-z765-2021,0.3.0,Under review,80.8,869,12.2
+city-apartment,"City apartment with 10 m² balcony","WoFlV (Wohnfläche)",DE,de-woflv-2004,0.3.0,Proposal,74.5,802,3.5
+city-apartment,"City apartment with 10 m² balcony","NEN 2580 / Meetinstructie (GOW)",NL,nl-meetinstructie-2019-07,0.1.5,Reviewed,72,775,0
+city-apartment,"City apartment with 10 m² balcony","RICS GIA (full internal)",UK,uk-gia,0.1.0,Proposal,72,775,0
+city-apartment,"City apartment with 10 m² balcony","Loi Carrez (Privative)",FR,fr-carrez-1996,0.2.0,Proposal,72,775,0
+city-apartment,"City apartment with 10 m² balcony","Loi Boutin (Habitable)",FR,fr-boutin-2009,0.2.0,Proposal,72,775,0
+detached-garage-basement,"Detached home with attached garage & basement","RICS GIA (full internal)",UK,uk-gia,0.1.0,Proposal,180,1938,95.7
+detached-garage-basement,"Detached home with attached garage & basement","ANSI Z765 (GLA above grade)",US,us-ansi-z765-2021,0.3.0,Under review,105.4,1134,14.6
+detached-garage-basement,"Detached home with attached garage & basement","NEN 2580 / Meetinstructie (GOW)",NL,nl-meetinstructie-2019-07,0.1.5,Reviewed,92,990,0
+detached-garage-basement,"Detached home with attached garage & basement","WoFlV (Wohnfläche)",DE,de-woflv-2004,0.3.0,Proposal,80,861,-13
+detached-garage-basement,"Detached home with attached garage & basement","Loi Carrez (Privative)",FR,fr-carrez-1996,0.2.0,Proposal,80,861,-13
+detached-garage-basement,"Detached home with attached garage & basement","Loi Boutin (Habitable)",FR,fr-boutin-2009,0.2.0,Proposal,80,861,-13

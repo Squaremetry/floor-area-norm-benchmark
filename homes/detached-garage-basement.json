@@ -1,0 +1,33 @@
+{
+  "id": "detached-garage-basement",
+  "name": "Detached home with attached garage & basement",
+  "synthetic": true,
+  "units": "meters",
+  "outerWallThicknessM": 0.3,
+  "floors": [
+    {
+      "id": "ground",
+      "livingInteriorWidthM": 10.0,
+      "livingInteriorDepthM": 8.0,
+      "attachedGarageInteriorWidthM": 4.0,
+      "attachedGarageInteriorDepthM": 5.0,
+      "attachedGarageHeated": false,
+      "exteriorWidthM": 14.9,
+      "exteriorDepthM": 8.6,
+      "clearHeightM": 2.7,
+      "aboveGrade": true
+    },
+    {
+      "id": "basement",
+      "interiorWidthM": 10.0,
+      "interiorDepthM": 8.0,
+      "exteriorWidthM": 10.6,
+      "exteriorDepthM": 8.6,
+      "clearHeightM": 2.3,
+      "aboveGrade": false,
+      "heatedOrInsulated": true
+    }
+  ],
+  "outdoor": [],
+  "outbuildings": []
+}
